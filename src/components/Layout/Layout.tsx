@@ -5,6 +5,7 @@ const navItems = [
   { path: '/', label: 'Home' },
   { path: '/dc', label: 'DC Circuits' },
   { path: '/ac', label: 'AC Circuits' },
+  { path: '/circuit-lab', label: 'Circuit Lab' },
   { path: '/reference', label: 'Formulas' },
 ];
 

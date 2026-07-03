@@ -6,6 +6,7 @@ Interactive DC and AC circuit theory learning tool for students.
 
 - **DC Calculators:** Ohm's law, series/parallel, voltage/current dividers, nodal analysis, Thevenin/Norton
 - **AC Calculators:** Impedance, series/parallel RLC, phasors, AC power, resonance
+- **Circuit Lab:** Draw simple DC circuits and simulate node voltages and branch currents
 - **Step-by-step solutions** with show/hide toggle
 - **Example problems** one-click load
 - **SI unit prefixes** (m, k, M, μ, n)

@@ -19,6 +19,14 @@ const acTools = [
   { path: '/ac/resonance', title: 'RLC Resonance', desc: 'Resonant frequency and Q factor' },
 ];
 
+const labTools = [
+  {
+    path: '/circuit-lab',
+    title: 'Circuit Lab',
+    desc: 'Draw a circuit graph, enter values, and solve node voltages and branch currents',
+  },
+];
+
 export default function Home() {
   return (
     <div className="home">
@@ -50,6 +58,18 @@ export default function Home() {
         <div className="card-grid">
           {acTools.map((tool) => (
             <Link key={tool.path} to={tool.path} className="card card-ac">
+              <h3>{tool.title}</h3>
+              <p>{tool.desc}</p>
+            </Link>
+          ))}
+        </div>
+      </section>
+
+      <section className="module-section">
+        <h2 className="module-title">Circuit Lab</h2>
+        <div className="card-grid">
+          {labTools.map((tool) => (
+            <Link key={tool.path} to={tool.path} className="card">
               <h3>{tool.title}</h3>
               <p>{tool.desc}</p>
             </Link>

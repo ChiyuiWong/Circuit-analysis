@@ -15,6 +15,7 @@ import ParallelACPage from './pages/AC/ParallelACPage';
 import PhasorPage from './pages/AC/PhasorPage';
 import ACPowerPage from './pages/AC/ACPowerPage';
 import ResonancePage from './pages/AC/ResonancePage';
+import CircuitLab from './pages/CircuitLab';
 import Reference from './pages/Reference';
 
 export default function App() {
@@ -39,6 +40,7 @@ export default function App() {
             <Route path="power" element={<ACPowerPage />} />
             <Route path="resonance" element={<ResonancePage />} />
           </Route>
+          <Route path="circuit-lab" element={<CircuitLab />} />
           <Route path="reference" element={<Reference />} />
         </Route>
       </Routes>
