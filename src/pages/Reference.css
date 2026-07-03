@@ -1,0 +1,92 @@
+.reference h1 {
+  font-size: 1.6rem;
+  margin: 0 0 0.5rem;
+}
+
+.ref-desc {
+  color: var(--text-muted);
+  margin: 0 0 1.25rem;
+}
+
+.ref-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+  align-items: center;
+}
+
+.ref-search {
+  flex: 1;
+  min-width: 200px;
+  padding: 0.55rem 0.85rem;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  font-size: 0.95rem;
+  background: var(--surface);
+  color: var(--text);
+}
+
+.ref-filters {
+  display: flex;
+  gap: 0.35rem;
+}
+
+.ref-filter {
+  padding: 0.4rem 0.85rem;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--surface);
+  cursor: pointer;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.ref-filter.active {
+  background: var(--accent-soft);
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.formula-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1rem;
+}
+
+.formula-card {
+  padding: 1.15rem;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+}
+
+.formula-card h3 {
+  margin: 0 0 0.5rem;
+  font-size: 1rem;
+}
+
+.formula-card p {
+  margin: 0.75rem 0 0;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.formula-latex {
+  overflow-x: auto;
+  padding: 0.5rem 0;
+}
+
+.formula-dc {
+  border-left: 3px solid var(--dc-accent);
+}
+
+.formula-ac {
+  border-left: 3px solid var(--ac-accent);
+}
+
+.ref-empty {
+  text-align: center;
+  color: var(--text-muted);
+  padding: 2rem;
+}
